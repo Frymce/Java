@@ -3,10 +3,10 @@ package model;
 public class Clients {
     
     private String name;
-    private int phone;
+    private String phone;
     private String email;
 
-    public Clients(String name, int phone, String email) {
+    public Clients(String name, String phone, String email) {
         this.name = name;
         this.phone = phone;
         this.email = email;
@@ -18,10 +18,10 @@ public class Clients {
     public void setName(String name) {
         this.name = name;
     }
-    public int getPhone() {
+    public String getPhone() {
         return phone;
     }
-    public void setPhone(int phone) {
+    public void setPhone(String phone) {
         this.phone = phone;
     }
     public String getEmail() {

@@ -40,7 +40,7 @@ public class Products {
     }
 
     public static int calculateTotalPrice(Products product, int quantity) {
-        return (int) (product.getPrice());
+        return (int) (product.getPrice() * quantity);
     }
 
 
